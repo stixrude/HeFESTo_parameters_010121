@@ -1,4 +1,6 @@
 # HeFESTo_Parameters_010121
+This parameter set is now packaged with the HeFESTo code, as PAR/inv010121 under https://github.com/stixrude/HeFESTo. This repository is kept so that existing, published links continue to work.
+
 Parameter set 010121 for use with the code:
 HeFESTo by L. Stixrude and C. Lithgow-Bertelloni, 2005-
 https://github.com/stixrude/HeFESToRepository
